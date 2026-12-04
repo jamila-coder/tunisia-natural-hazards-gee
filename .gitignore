@@ -1,0 +1,27 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large or raw data produced by the notebooks (regenerate with the notebooks)
+*.tif
+*.tiff
+firms_raw.csv
+dataset_all.csv
+predictors_*.csv
+samples_*.csv
+*_outputs/
+*.zip
+
+# Secrets
+.env
+*.key
+credentials*.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

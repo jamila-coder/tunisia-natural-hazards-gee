@@ -1,0 +1,14 @@
+# The notebooks run in Google Colab; these are the extra packages they install.
+earthengine-api
+folium
+xgboost
+shap
+rasterio
+matplotlib-scalebar
+geopandas
+scikit-learn
+pandas
+numpy
+scipy
+seaborn
+pyproj
